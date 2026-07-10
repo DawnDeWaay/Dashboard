@@ -6,11 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "format": "biome format --write .",
+    "lint": "biome lint --write .",
+    "check": "biome check --write ."
   },
   "dependencies": {
     "@aws-amplify/ui-react": "^6.5.5",
+    "@mui/icons-material": "^9.2.0",
     "@tailwindcss/postcss": "^4.3.2",
+    "@tanstack/react-query": "^5.101.2",
     "aws-amplify": "^6.6.6",
     "biome": "^0.3.3",
     "next": "14.2.10",
@@ -31,6 +35,6 @@
     "constructs": "^10.3.0",
     "esbuild": "^0.23.1",
     "tsx": "^4.19.0",
-    "typescript": "^5.6.2"
+    "typescript": "^7.0.2"
   }
 }
